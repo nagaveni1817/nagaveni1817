@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working on [LeetCode (DSA in Java) and AI-powered Projects](https://github.com/nagaveni1817/leetcode-solutions.git)
 
-- 🌱 I’m currently learning **Data Structures & Algorithms, Web Development, and CS Fundamentals.**
+- 🌱 I’m currently learning **Data Structures & Algorithms and CS Fundamentals.**
 
 - 🤝 I’m looking for help with **Open Source Contributions and Advanced DSA**
 
